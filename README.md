@@ -39,6 +39,7 @@
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/priiyaaannshu/CodingQuestions/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1049-last-stone-weight-ii](https://github.com/priiyaaannshu/CodingQuestions/tree/master/1049-last-stone-weight-ii) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/priiyaaannshu/CodingQuestions/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/priiyaaannshu/CodingQuestions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/priiyaaannshu/CodingQuestions/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1470-shuffle-the-array](https://github.com/priiyaaannshu/CodingQuestions/tree/master/1470-shuffle-the-array) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/priiyaaannshu/CodingQuestions/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
@@ -67,6 +68,7 @@
 | [0229-majority-element-ii](https://github.com/priiyaaannshu/CodingQuestions/tree/master/0229-majority-element-ii) |
 | [0496-next-greater-element-i](https://github.com/priiyaaannshu/CodingQuestions/tree/master/0496-next-greater-element-i) |
 | [0645-set-mismatch](https://github.com/priiyaaannshu/CodingQuestions/tree/master/0645-set-mismatch) |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/priiyaaannshu/CodingQuestions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -93,6 +95,7 @@
 | [0229-majority-element-ii](https://github.com/priiyaaannshu/CodingQuestions/tree/master/0229-majority-element-ii) |
 | [0455-assign-cookies](https://github.com/priiyaaannshu/CodingQuestions/tree/master/0455-assign-cookies) |
 | [0645-set-mismatch](https://github.com/priiyaaannshu/CodingQuestions/tree/master/0645-set-mismatch) |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/priiyaaannshu/CodingQuestions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Counting
 |  |
 | ------- |
@@ -276,4 +279,8 @@
 |  |
 | ------- |
 | [0645-set-mismatch](https://github.com/priiyaaannshu/CodingQuestions/tree/master/0645-set-mismatch) |
+## Counting Sort
+|  |
+| ------- |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/priiyaaannshu/CodingQuestions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 <!---LeetCode Topics End-->
