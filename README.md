@@ -32,6 +32,7 @@
 | [0496-next-greater-element-i](https://github.com/priiyaaannshu/CodingQuestions/tree/master/0496-next-greater-element-i) |
 | [0518-coin-change-ii](https://github.com/priiyaaannshu/CodingQuestions/tree/master/0518-coin-change-ii) |
 | [0540-single-element-in-a-sorted-array](https://github.com/priiyaaannshu/CodingQuestions/tree/master/0540-single-element-in-a-sorted-array) |
+| [0645-set-mismatch](https://github.com/priiyaaannshu/CodingQuestions/tree/master/0645-set-mismatch) |
 | [0704-binary-search](https://github.com/priiyaaannshu/CodingQuestions/tree/master/0704-binary-search) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/priiyaaannshu/CodingQuestions/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [0875-koko-eating-bananas](https://github.com/priiyaaannshu/CodingQuestions/tree/master/0875-koko-eating-bananas) |
@@ -65,6 +66,7 @@
 | [0160-intersection-of-two-linked-lists](https://github.com/priiyaaannshu/CodingQuestions/tree/master/0160-intersection-of-two-linked-lists) |
 | [0229-majority-element-ii](https://github.com/priiyaaannshu/CodingQuestions/tree/master/0229-majority-element-ii) |
 | [0496-next-greater-element-i](https://github.com/priiyaaannshu/CodingQuestions/tree/master/0496-next-greater-element-i) |
+| [0645-set-mismatch](https://github.com/priiyaaannshu/CodingQuestions/tree/master/0645-set-mismatch) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -90,6 +92,7 @@
 | [0088-merge-sorted-array](https://github.com/priiyaaannshu/CodingQuestions/tree/master/0088-merge-sorted-array) |
 | [0229-majority-element-ii](https://github.com/priiyaaannshu/CodingQuestions/tree/master/0229-majority-element-ii) |
 | [0455-assign-cookies](https://github.com/priiyaaannshu/CodingQuestions/tree/master/0455-assign-cookies) |
+| [0645-set-mismatch](https://github.com/priiyaaannshu/CodingQuestions/tree/master/0645-set-mismatch) |
 ## Counting
 |  |
 | ------- |
@@ -269,4 +272,8 @@
 |  |
 | ------- |
 | [0494-target-sum](https://github.com/priiyaaannshu/CodingQuestions/tree/master/0494-target-sum) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0645-set-mismatch](https://github.com/priiyaaannshu/CodingQuestions/tree/master/0645-set-mismatch) |
 <!---LeetCode Topics End-->
