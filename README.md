@@ -26,6 +26,7 @@
 | [0240-search-a-2d-matrix-ii](https://github.com/priiyaaannshu/CodingQuestions/tree/master/0240-search-a-2d-matrix-ii) |
 | [0322-coin-change](https://github.com/priiyaaannshu/CodingQuestions/tree/master/0322-coin-change) |
 | [0410-split-array-largest-sum](https://github.com/priiyaaannshu/CodingQuestions/tree/master/0410-split-array-largest-sum) |
+| [0448-find-all-numbers-disappeared-in-an-array](https://github.com/priiyaaannshu/CodingQuestions/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0455-assign-cookies](https://github.com/priiyaaannshu/CodingQuestions/tree/master/0455-assign-cookies) |
 | [0485-max-consecutive-ones](https://github.com/priiyaaannshu/CodingQuestions/tree/master/0485-max-consecutive-ones) |
 | [0494-target-sum](https://github.com/priiyaaannshu/CodingQuestions/tree/master/0494-target-sum) |
@@ -66,6 +67,7 @@
 | [0142-linked-list-cycle-ii](https://github.com/priiyaaannshu/CodingQuestions/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/priiyaaannshu/CodingQuestions/tree/master/0160-intersection-of-two-linked-lists) |
 | [0229-majority-element-ii](https://github.com/priiyaaannshu/CodingQuestions/tree/master/0229-majority-element-ii) |
+| [0448-find-all-numbers-disappeared-in-an-array](https://github.com/priiyaaannshu/CodingQuestions/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0496-next-greater-element-i](https://github.com/priiyaaannshu/CodingQuestions/tree/master/0496-next-greater-element-i) |
 | [0645-set-mismatch](https://github.com/priiyaaannshu/CodingQuestions/tree/master/0645-set-mismatch) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/priiyaaannshu/CodingQuestions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
