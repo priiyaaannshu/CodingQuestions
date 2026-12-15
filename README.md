@@ -19,6 +19,7 @@
 | [0075-sort-colors](https://github.com/priiyaaannshu/CodingQuestions/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/priiyaaannshu/CodingQuestions/tree/master/0088-merge-sorted-array) |
 | [0118-pascals-triangle](https://github.com/priiyaaannshu/CodingQuestions/tree/master/0118-pascals-triangle) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/priiyaaannshu/CodingQuestions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/priiyaaannshu/CodingQuestions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/priiyaaannshu/CodingQuestions/tree/master/0162-find-peak-element) |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/priiyaaannshu/CodingQuestions/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
@@ -79,6 +80,7 @@
 | [0042-trapping-rain-water](https://github.com/priiyaaannshu/CodingQuestions/tree/master/0042-trapping-rain-water) |
 | [0063-unique-paths-ii](https://github.com/priiyaaannshu/CodingQuestions/tree/master/0063-unique-paths-ii) |
 | [0118-pascals-triangle](https://github.com/priiyaaannshu/CodingQuestions/tree/master/0118-pascals-triangle) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/priiyaaannshu/CodingQuestions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/priiyaaannshu/CodingQuestions/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
 | [0198-house-robber](https://github.com/priiyaaannshu/CodingQuestions/tree/master/0198-house-robber) |
 | [0322-coin-change](https://github.com/priiyaaannshu/CodingQuestions/tree/master/0322-coin-change) |
